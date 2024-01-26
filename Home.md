@@ -11,7 +11,10 @@ Table 1:
 Regular| My hand|Yes 
 
 ![](https://github.com/OrenNet/OreNet.git)
-
+<div align="left">
+         <img src="https://github.com/OrenNet/OreNet.git" style="width:100%;">
+      </a>
+</div>
 
 
 ## Heading 2
